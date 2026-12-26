@@ -1,65 +1,57 @@
-# KilashBeauty
+# KilashBeauty — Website Concept
 
-A modern lash studio website built with **Next.js, React, and Tailwind CSS**.  
-Designed for clean visuals, smooth section-based navigation, and classy on-scroll animations.
+A lash studio website concept built with **Next.js, React, TypeScript, and Tailwind CSS**.
 
-👉 **Live site:** https://kyla-zeit.github.io/kilashbeauty
+> **Portfolio concept:** This is a front-end concept demo. The booking form does not send messages or book appointments, and the studio address, phone number, ratings, and testimonials are sample content.
 
----
+**[View the live demo](https://kyla-zeit.github.io/kilashbeauty/)**
 
-## 🚀 Features
+## Features
 
-- **Responsive** across desktop, tablet, and mobile
-- **Smooth scroll** navigation (anchors + sticky header offset)
-- **On-scroll reveal** animations (IntersectionObserver)
-- **Hero, Services, Gallery, Testimonials, Contact** sections
-- **Custom brand logo** + gradient color system
-- **Accessible**: prefers-reduced-motion fallback disables animations
-- Ready to **deploy on GitHub Pages** (static export)
+- Responsive layout for desktop, tablet, and mobile
+- Smooth-scroll navigation with a sticky header
+- On-scroll reveal animations with a `prefers-reduced-motion` fallback
+- Hero, services, gallery, sample testimonials, and contact sections
+- Custom brand logo and gradient colour system
+- Static export for GitHub Pages, including the `/kilashbeauty` base path for page assets
 
----
+## Project structure
 
-## 📂 Project Structure
-
-<pre>
+```text
 kilashbeauty/
-│── app/
-│   │── layout.tsx
-│   │── page.tsx
-│   │── globals.css
-│   │── components/
-│   │   │── Reveal.tsx
-│   │   │── navigation.tsx
-│   │   │── hero-section.tsx
-│   │   │── services-section.tsx
-│   │   │── gallery-section.tsx
-│   │   │── testimonials-section.tsx
-│   │   └── contact-section.tsx
-│   │── ui/
-│   │   └── button.tsx
-│   │── hooks/
-│   │── lib/
-│   │   └── basePath.ts
-│
-│── public/
-│   │── logo-kilashbeauty.svg
-│   │── favicon.ico
-│   └── assets/
-│       │── *.jpg
-│       └── *.png
-│
-│── tailwind.config.ts
-│── postcss.config.js
-│── package.json
-└── README.md
-</pre>
+├── app/
+│   ├── layout.tsx     # root layout and metadata
+│   ├── page.tsx       # home page composition
+│   └── globals.css
+├── components/        # page sections, plus ui/ primitives
+├── hooks/
+├── lib/
+│   └── basePath.ts    # prefixes public asset paths for GitHub Pages
+├── public/            # images served by the exported site
+├── next.config.mjs    # static export and base path configuration
+├── postcss.config.mjs
+└── package.json
+```
 
----
+## Run locally
 
-## 🛠️ Tech Stack
+Requirements: Node.js 20 or newer, and npm.
 
-- **Next.js (App Router)**
-- **React** + **TypeScript**
-- **Tailwind CSS v4** (+ small utility layer for animations & edge-feather)
-- **Lucide Icons**
-- Optional: **shadcn/ui**-style button variants
+```bash
+npm ci
+npm run dev
+```
+
+Then open `http://localhost:3000/`.
+
+## Build
+
+```bash
+npm run build
+```
+
+Next.js writes the static export to `out/`. A GitHub Actions workflow (`.github/workflows/pages.yml`) builds the site and deploys it to GitHub Pages on every push to `main`.
+
+## Licence
+
+No licence is granted for reuse of this code or content. The business name, logo, and photographs belong to their respective owners.

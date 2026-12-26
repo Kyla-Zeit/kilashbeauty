@@ -46,7 +46,8 @@ export function ContactSection() {
                   placeholder="Tell us about your desired lash look or any questions you have..."
                   className="min-h-[120px]"
                 />
-                <Button className="w-full">Send Message</Button>
+                <Button className="w-full" type="button">Send Message (Demo)</Button>
+                <p className="text-sm text-muted-foreground">Demo only: this form does not send messages or book appointments.</p>
               </CardContent>
             </Card>
           </Reveal>
@@ -67,7 +68,7 @@ export function ContactSection() {
                       <div>
                         <h3 className="font-semibold mb-1">Visit Our Studio</h3>
                         <p className="text-muted-foreground">
-                          123 Beauty Lane
+                          123 Beauty Lane (sample address)
                           <br />
                           Downtown District
                           <br />
