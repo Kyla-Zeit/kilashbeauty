@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import { withBase } from '@/lib/basePath'
 import { Button } from '@/components/ui/button'
 import Reveal from '@/components/Reveal'
 
@@ -102,7 +103,7 @@ export function GallerySection() {
             >
               <div className="group relative overflow-hidden rounded-lg aspect-square bg-muted hover-lift">
                 <img
-                  src={image.src || '/placeholder.svg'}
+                  src={withBase(image.src || '/placeholder.svg')}
                   alt={image.alt}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 />
